@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 3rem 10rem;
+  align-items: center;
+}
+
+.heading {
+  font-size: 1.5rem;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.heading:hover {
+  color: #b74b4b;
+}
+
+.heading::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 0.2rem;
+  background-color: #b74b4b;
+  transition: width 0.4s ease-in-out;
+}
+
+.heading:hover::after {
+  width: 100%;
+}
+
+.name {
+  font-size: 3rem;
+  color: #b74b4b;
+}
+
+.sections {
+  display: flex;
+  gap: 8rem;
+  align-items: center;
+}
+
+.image-container {
+  position: relative;
+  width: 30%;
+  height: 90vh;
+  overflow: hidden;
+}
