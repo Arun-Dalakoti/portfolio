@@ -21,7 +21,7 @@
 .heading::after {
   content: "";
   position: absolute;
-  bottom: 0;
+  bottom: -0.5rem;
   left: 0;
   width: 0;
   height: 0.2rem;
@@ -42,11 +42,4 @@
   display: flex;
   gap: 8rem;
   align-items: center;
-}
-
-.image-container {
-  position: relative;
-  width: 30%;
-  height: 90vh;
-  overflow: hidden;
 }

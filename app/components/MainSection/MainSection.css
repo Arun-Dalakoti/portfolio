@@ -1,0 +1,59 @@
+.description-section {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  gap: 10rem;
+  align-items: center;
+}
+
+.about {
+  font-size: 5rem;
+}
+
+span {
+  color: #b74b4b;
+}
+
+.description {
+  font-size: 1.5rem;
+}
+
+.description-info {
+  width: 60%;
+}
+
+.current-status {
+  font-size: 2rem;
+}
+
+.about-section {
+  display: flex;
+  gap: 4px;
+  flex-direction: column;
+}
+
+.connect-image {
+  border-radius: 50%;
+  border: 1px solid #b74b4b;
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+
+  cursor: pointer;
+}
+
+.connect {
+  display: flex;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.image-container {
+  position: relative;
+  width: 40%;
+  height: calc(100vh - 105px);
+  overflow: hidden;
+
+  border-radius: 50%;
+}
